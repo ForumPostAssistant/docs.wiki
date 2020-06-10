@@ -33,7 +33,7 @@ A knowledge of Jekyll is __*not required*__ to edit textual content, but a basic
 |assets/images/|site images|   |
 |assets/project-files/|site related master file archives|   |
 |.gitignore|   |   |
-|LICENSE|   |GPL-3.0|
+|LICENSE|   |GPL-2.0|
 |README .md|repository introduction content|markdown formatted file to display repository introduction|
 |_config.yml|jekyll site configuration|   |
 |favicon.ico|   |   |
